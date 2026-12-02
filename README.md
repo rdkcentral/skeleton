@@ -2,11 +2,15 @@
 
 A simple skeleton server where we document our conventions through real code.
 
-[![Build Status](https://github.com/xmidt-org/skeleton/workflows/CI/badge.svg)](https://github.com/xmidt-org/skeleton/actions)
-[![codecov](https://codecov.io/gh/xmidt-org/skeleton/graph/badge.svg?token=Y6zCWCfhib)](https://codecov.io/gh/xmidt-org/skeleton)
-[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/skeleton/blob/main/LICENSE)
-[![GitHub Release](https://img.shields.io/github/v/release/xmidt-org/skeleton)](https://github.com/xmidt-org/skeleton/releases)
-[![PkgGoDev](https://pkg.go.dev/badge/github.com/xmidt-org/skeleton)](https://pkg.go.dev/github.com/xmidt-org/skeleton)
+[![Build Status](https://github.com/rdkcentral/skeleton/workflows/CI/badge.svg)](https://github.com/rdkcentral/skeleton/actions)
+[![Apache V2 License](https://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/rdkcentral/skeleton/blob/main/LICENSE)
+[![GitHub Release](https://img.shields.io/github/v/release/rdkcentral/skeleton)](https://github.com/rdkcentral/skeleton/releases)
+[![PkgGoDev](https://pkg.go.dev/badge/github.com/rdkcentral/skeleton)](https://pkg.go.dev/github.com/rdkcentral/skeleton)
+
+> [!NOTE]
+> This repository moved from [xmidt-org/skeleton](https://github.com/xmidt-org/skeleton).
+> The Go module path is now `github.com/rdkcentral/skeleton`. To migrate, change
+> imports of `github.com/xmidt-org/skeleton` to `github.com/rdkcentral/skeleton`.
 
 ## Summary
 

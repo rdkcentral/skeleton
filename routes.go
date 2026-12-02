@@ -8,11 +8,11 @@ import (
 	"strings"
 
 	"github.com/go-chi/chi/v5"
+	"github.com/rdkcentral/skeleton/internal/apiauth"
+	"github.com/rdkcentral/skeleton/internal/oker"
 	"github.com/xmidt-org/arrange/arrangehttp"
 	"github.com/xmidt-org/arrange/arrangepprof"
 	"github.com/xmidt-org/httpaux"
-	"github.com/xmidt-org/skeleton/internal/apiauth"
-	"github.com/xmidt-org/skeleton/internal/oker"
 	"github.com/xmidt-org/touchstone/touchhttp"
 	"go.uber.org/fx"
 )

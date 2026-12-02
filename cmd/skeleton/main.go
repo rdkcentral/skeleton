@@ -8,7 +8,7 @@ import (
 	"os"
 	"runtime/debug"
 
-	"github.com/xmidt-org/skeleton"
+	"github.com/rdkcentral/skeleton"
 )
 
 func main() {
