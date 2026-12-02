@@ -1,4 +1,4 @@
-module github.com/xmidt-org/skeleton
+module github.com/rdkcentral/skeleton
 
 go 1.27.1
 
