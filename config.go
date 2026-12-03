@@ -12,11 +12,11 @@ import (
 	"github.com/rdkcentral/arrange/arrangehttp"
 	"github.com/rdkcentral/arrange/arrangepprof"
 	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/skeleton/internal/apiauth"
 	"github.com/rdkcentral/skeleton/internal/oker"
 	"github.com/rdkcentral/touchstone"
 	"github.com/rdkcentral/touchstone/touchhttp"
-	"github.com/xmidt-org/sallust"
 	"gopkg.in/dealancer/validate.v2"
 )
 

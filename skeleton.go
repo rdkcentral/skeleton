@@ -14,12 +14,12 @@ import (
 	_ "github.com/goschtalt/yaml-encoder"
 	"github.com/rdkcentral/arrange/arrangehttp"
 	"github.com/rdkcentral/candlelight"
+	"github.com/rdkcentral/sallust"
 	"github.com/rdkcentral/skeleton/internal/apiauth"
 	"github.com/rdkcentral/skeleton/internal/metrics"
 	"github.com/rdkcentral/skeleton/internal/oker"
 	"github.com/rdkcentral/touchstone"
 	"github.com/rdkcentral/touchstone/touchhttp"
-	"github.com/xmidt-org/sallust"
 
 	"go.uber.org/fx"
 	"go.uber.org/fx/fxevent"

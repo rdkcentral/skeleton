@@ -17,9 +17,9 @@ require (
 	github.com/rdkcentral/clortho v0.5.6
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/httpaux v0.4.8
+	github.com/rdkcentral/sallust v0.2.12
 	github.com/rdkcentral/touchstone v0.1.10
 	github.com/stretchr/testify v1.12.1
-	github.com/xmidt-org/sallust v0.2.11
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
 	gopkg.in/dealancer/validate.v2 v2.1.0
