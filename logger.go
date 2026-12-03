@@ -4,7 +4,7 @@
 package skeleton
 
 import (
-	"github.com/xmidt-org/sallust"
+	"github.com/rdkcentral/sallust"
 	"go.uber.org/zap"
 	"go.uber.org/zap/zapcore"
 )

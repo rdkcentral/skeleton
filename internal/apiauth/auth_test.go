@@ -16,9 +16,9 @@ import (
 	"github.com/lestrrat-go/jwx/v4/jwa"
 	"github.com/lestrrat-go/jwx/v4/jwk"
 	"github.com/lestrrat-go/jwx/v4/jwt"
+	"github.com/rdkcentral/bascule"
 	"github.com/stretchr/testify/mock"
 	"github.com/stretchr/testify/suite"
-	"github.com/xmidt-org/bascule"
 )
 
 type MockTokenProvider struct {

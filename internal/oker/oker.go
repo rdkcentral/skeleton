@@ -7,7 +7,7 @@ import (
 	"net/http"
 	"time"
 
-	"github.com/xmidt-org/eventor"
+	"github.com/rdkcentral/eventor"
 )
 
 type Config struct {

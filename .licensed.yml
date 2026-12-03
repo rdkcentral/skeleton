@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026 Comcast Cable Communications Management, LLC
+# SPDX-License-Identifier: Apache-2.0
+#
+# Dependencies whose license file licensee can't classify (reported as "other").
+# Each was checked by hand; the real SPDX license is on the right.
+---
+reviewed:
+  go:
+    - github.com/goschtalt/approx                 # bsd-3-clause (no title line in LICENSE)
+    - github.com/goschtalt/goschtalt              # apache-2.0 (reflowed text)
+    - github.com/goschtalt/yaml-decoder           # apache-2.0
+    - github.com/goschtalt/yaml-encoder           # apache-2.0 (reflowed text)

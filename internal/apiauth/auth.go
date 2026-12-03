@@ -11,11 +11,11 @@ import (
 	"time"
 
 	"github.com/lestrrat-go/jwx/v4/jwt"
-	"github.com/xmidt-org/arrange/arrangehttp"
-	"github.com/xmidt-org/bascule"
-	"github.com/xmidt-org/bascule/basculehttp"
-	"github.com/xmidt-org/bascule/basculejwt"
-	"github.com/xmidt-org/clortho"
+	"github.com/rdkcentral/arrange/arrangehttp"
+	"github.com/rdkcentral/bascule"
+	"github.com/rdkcentral/bascule/basculehttp"
+	"github.com/rdkcentral/bascule/basculejwt"
+	"github.com/rdkcentral/clortho"
 )
 
 // Config is a struct that holds the configuration for the Auth middleware.
