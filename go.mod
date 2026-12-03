@@ -11,14 +11,14 @@ require (
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v4 v4.7.0
 	github.com/prometheus/client_golang v1.25.0
-	github.com/rdkcentral/arrange v0.5.15
+	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/bascule v1.8.7
 	github.com/rdkcentral/candlelight v0.4.4
-	github.com/rdkcentral/clortho v0.5.6
+	github.com/rdkcentral/clortho v0.5.7
 	github.com/rdkcentral/eventor v1.0.55
-	github.com/rdkcentral/httpaux v0.4.8
+	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/sallust v0.2.12
-	github.com/rdkcentral/touchstone v0.1.10
+	github.com/rdkcentral/touchstone v0.1.11
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/fx v1.24.0
 	go.uber.org/zap v1.28.0
@@ -43,11 +43,9 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
+	github.com/rdkcentral/chronon v0.1.17 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
-	github.com/xmidt-org/chronon v0.1.15 // indirect
-	github.com/xmidt-org/eventor v1.0.53 // indirect
-	github.com/xmidt-org/httpaux v0.4.7 // indirect
 	github.com/xmidt-org/wrp-go/v5 v5.4.7 // indirect
 	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
