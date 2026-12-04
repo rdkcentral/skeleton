@@ -13,7 +13,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/bascule v1.8.7
-	github.com/rdkcentral/candlelight v0.4.4
+	github.com/rdkcentral/candlelight v0.4.5
 	github.com/rdkcentral/clortho v0.5.7
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/httpaux v0.4.9
@@ -44,10 +44,10 @@ require (
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
 	github.com/rdkcentral/chronon v0.1.17 // indirect
+	github.com/rdkcentral/wrp-go/v5 v5.4.9 // indirect
+	github.com/rdkcentral/wrphttp v0.4.4 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
 	github.com/tinylib/msgp v1.6.5 // indirect
-	github.com/xmidt-org/wrp-go/v5 v5.4.7 // indirect
-	github.com/xmidt-org/wrphttp v0.4.0 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.47.0 // indirect
