@@ -9,7 +9,7 @@ require (
 	github.com/goschtalt/goschtalt v0.28.1
 	github.com/goschtalt/yaml-decoder v0.0.1
 	github.com/goschtalt/yaml-encoder v0.0.4
-	github.com/lestrrat-go/jwx/v4 v4.7.0
+	github.com/lestrrat-go/jwx/v4 v4.7.1
 	github.com/prometheus/client_golang v1.25.0
 	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/bascule v1.8.7
