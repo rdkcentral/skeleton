@@ -17,7 +17,7 @@ require (
 	github.com/rdkcentral/clortho v0.5.7
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/httpaux v0.4.9
-	github.com/rdkcentral/sallust v0.2.12
+	github.com/rdkcentral/sallust v0.2.13
 	github.com/rdkcentral/touchstone v0.1.11
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/fx v1.24.0
