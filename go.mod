@@ -14,7 +14,7 @@ require (
 	github.com/rdkcentral/arrange v0.5.16
 	github.com/rdkcentral/bascule v1.8.8
 	github.com/rdkcentral/candlelight v0.4.6
-	github.com/rdkcentral/clortho v0.5.7
+	github.com/rdkcentral/clortho v0.5.8
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/sallust v0.2.13
