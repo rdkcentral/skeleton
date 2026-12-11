@@ -11,7 +11,7 @@ require (
 	github.com/goschtalt/yaml-encoder v0.0.4
 	github.com/lestrrat-go/jwx/v4 v4.7.2
 	github.com/prometheus/client_golang v1.25.0
-	github.com/rdkcentral/arrange v0.5.16
+	github.com/rdkcentral/arrange v0.5.17
 	github.com/rdkcentral/bascule v1.8.8
 	github.com/rdkcentral/candlelight v0.4.6
 	github.com/rdkcentral/clortho v0.5.8
