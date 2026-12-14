@@ -14,7 +14,7 @@ require (
 	github.com/rdkcentral/arrange v0.5.17
 	github.com/rdkcentral/bascule v1.8.10
 	github.com/rdkcentral/candlelight v0.4.6
-	github.com/rdkcentral/clortho v0.5.8
+	github.com/rdkcentral/clortho v0.5.11
 	github.com/rdkcentral/eventor v1.0.55
 	github.com/rdkcentral/httpaux v0.4.9
 	github.com/rdkcentral/sallust v0.2.13
@@ -43,7 +43,7 @@ require (
 	github.com/prometheus/client_model v0.6.3 // indirect
 	github.com/prometheus/common v0.74.0 // indirect
 	github.com/prometheus/procfs v0.23.0 // indirect
-	github.com/rdkcentral/chronon v0.1.17 // indirect
+	github.com/rdkcentral/chronon v0.1.18 // indirect
 	github.com/rdkcentral/wrp-go/v5 v5.4.9 // indirect
 	github.com/rdkcentral/wrphttp v0.4.5 // indirect
 	github.com/stretchr/objx v0.5.3 // indirect
